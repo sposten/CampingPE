@@ -1224,7 +1224,7 @@ Kids can be wonderful campers. They notice everything, they think a tent is a fo
 - **Warmth and dryness matter even more.** Kids lose heat faster and won't always say they're cold. Bring extra layers and dry socks, and check on them.
 - **Make them part of the crew:** pumping the water filter, finding the campsite number, being "Leave No Trace inspector" during the final sweep.
 - **Safety rules, spoken out loud:** stay out of the "kitchen zone" when the stove is on, walk around the fire, never go near water alone, and stay in sight.
-- **Bug repellent and sunscreen:** follow the label's age limits (the CDC notes that oil of lemon eucalyptus and PMD products shouldn't be used on children under 3).
+- **Bug repellent and sunscreen:** follow the label's age limits. The CDC advises against using *any* insect repellent on babies under 2 months old (use protective clothing and mosquito netting instead), and against using oil of lemon eucalyptus (OLE) or para-menthane-diol (PMD) products on children under 3. Apply sunscreen first, then repellent; for babies under 6 months, rely on shade and clothing and ask a doctor before using sunscreen.
 
 Build in time to do nothing: poking a stick in a creek for an hour is a successful trip.
 
@@ -1486,12 +1486,13 @@ Plan Ahead and Prepare · Travel and Camp on Durable Surfaces · Dispose of Wast
 - **NPS (National Park Service):** Manages US national parks.
 - **NSF 53/58:** Standards for filters certified to reduce cysts like *Giardia* and *Crypto*.
 - **NWS (National Weather Service):** US weather forecasts and warnings, including lightning safety.
-- **OLE (oil of lemon eucalyptus):** EPA-registered repellent; not for children under 3.
+- **OLE (oil of lemon eucalyptus):** EPA-registered repellent (active ingredient PMD); not for children under 3.
 - **Permethrin:** Insecticide for treating clothing and gear (not skin).
 - **Permit:** Agency permission for overnight or popular-area use, often with rules attached.
 - **Personal locator beacon (PLB):** A satellite device that sends an SOS and your location.
 - **PFD (personal flotation device):** A life jacket.
 - **Picaridin:** A common EPA-registered insect repellent.
+- **PMD (para-menthane-diol):** Active insect-repellent ingredient in oil of lemon eucalyptus and synthetic equivalents; not for children under 3.
 - **Point forecast:** An NWS forecast for an exact map location.
 - **Puffy:** Insulated down or synthetic jacket.
 
