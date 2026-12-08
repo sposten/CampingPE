@@ -1251,7 +1251,7 @@ Most of being a good outdoor neighbor is just good manners outdoors.
 - **Bikers yield** to hikers and horses.
 - **Hikers yield to horses and pack stock** by stepping calmly off the trail on the downhill side and speaking in a normal voice so the animals know you're human.
 
-**On the trail:** say hello as you pass, let faster hikers by, take breaks off to the side of the trail, and keep music in headphones. Drones are prohibited in national parks and wilderness areas, and many other places restrict them.
+**On the trail:** say hello as you pass, let faster hikers by, take breaks off to the side of the trail, and keep music in headphones. Launching or landing a drone is prohibited in national parks and in designated wilderness, and many other places restrict them.
 
 **In camp:** respect quiet hours, keep lights from shining into other people's tents, camp out of sight of others when you can, and don't walk through someone else's site. If a neighbor is breaking a rule (feeding wildlife, a fire during a ban), a friendly word often works; if it's dangerous or doesn't work, tell the camp host or a ranger.
 
