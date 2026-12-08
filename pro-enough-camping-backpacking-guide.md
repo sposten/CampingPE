@@ -1103,6 +1103,7 @@ They make the three-column list from §11. Between them they own a lot more than
 | Item | Priya | Jordan | Plan |
 | :--- | :--- | :--- | :--- |
 | Tent (2-person) | — | — | Borrow (the one from the shakedown, fixed) |
+| Tarp and cord | — | — | Borrow a lightweight tarp for a rain kitchen |
 | Pack | Has a 50 L | — | Jordan rents one, fitted at the store |
 | Sleeping bag | Has a 30 °F synthetic | Borrowed 40 °F bag | Jordan rents a bag with a 30 °F comfort rating |
 | Sleeping pad | Foam + inflatable | — | Jordan rents an insulated pad and buys a foam pad |
@@ -1124,7 +1125,7 @@ They make the three-column list from §11. Between them they own a lot more than
 
 ### 25. Packing and the Final Check
 
-The night before, they pack using Figure 5: sleeping bags at the bottom inside trash compactor liners, food canister and cook kit in the core against the back, rain gear and warm layers on top, snacks, map, sunscreen and headlamp in pockets. They split shared gear by weight: Priya carries the tent body and stove, Jordan carries the tent poles, fly and filter. Each carries a canister.
+The night before, they pack using Figure 5: sleeping bags at the bottom inside trash compactor liners, food canister and cook kit in the core against the back, rain gear and warm layers on top, snacks, map, sunscreen and headlamp in pockets. They split shared gear by weight: Priya carries the tent body, tarp and stove; Jordan carries the tent poles, fly and filter. Each carries a canister.
 
 **The weigh-in:** Priya's pack is 29 pounds with food and 2 liters of water; Jordan's is 33 pounds. Jordan weighs 165 pounds, so he's right around REI's 20% guideline. Priya weighs 130, so she's over. They move the stove and fuel to Jordan's pack and she drops the "just in case" second fleece, a paperback and a camp pillow (she'll stuff her puffy into its stuff sack instead). Now she's at 26 and Jordan is at about 35: a little heavy, and he decides he's fine with it for one trip.
 
