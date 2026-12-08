@@ -915,8 +915,8 @@ You don't need to know fifty knots. You need about five, tied right, without thi
 1. Pass the end of the guyline around the stake (or through the loop of a stake).
 2. Bring the end back alongside the standing part of the line (the part running back to the tent).
 3. Wrap the end **twice** around the standing part, working *toward* the stake, inside the loop.
-4. Make one more wrap around the standing part, this time **outside** the loop (on the far side of your first two wraps, away from the stake).
-5. Pull it snug. Slide the knot up the standing part to tighten the line; it holds when tension comes on.
+4. Bring the end past those two coils to the **outside** of the loop (away from the stake) and tie a **half hitch** around the standing part in the same direction—wrap around the standing part and tuck the end back through the new loop you just formed so it locks.
+5. Dress and pull the coils snug. Slide the knot up the standing part to tighten the line; it holds when tension comes on.
 
 Words are a poor substitute for watching hands do it. A good animated resource (Appendix C) shows each of these in slow motion; learn from that, then practice with real cord until you can tie them without looking.
 
