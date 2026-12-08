@@ -792,7 +792,7 @@ In the US, the **Interagency Grizzly Bear Committee (IGBC)** tests and certifies
 #### Camp Layout in Bear Country
 
 ![Triangle layout with the tent, kitchen and food storage at the three corners, each about 200 feet or 70 big steps apart, with the kitchen and food downwind of the tent](figures/fig04_bear_triangle.svg)
-*Figure 9. The bear-country "triangle": sleep, cook and store food in three separate spots, with the kitchen and food downwind of the tents. BearWise uses about 70 big steps between zones; local rules may differ.*
+*Figure 9. The bear-country "triangle": sleep, cook and store food in three separate spots, with the kitchen and food downwind of the tents. Distances vary by authority: BearWise and Leave No Trace use about 200 feet (70 big steps) between zones, while grizzly-country national parks (like Yellowstone and Glacier) and the IGBC recommend 100 yards (300 feet); local rules win.*
 
 - **Cook and eat away from your tent**, downwind if you can, and don't sleep in the clothes you cooked in.
 - **Nothing scented in the tent.** Not a granola bar wrapper, not toothpaste.
@@ -1358,6 +1358,7 @@ Ending a trip early is not a failure. Walking out because of a bad forecast, a b
 | Loaded pack | about **20%** of body weight (rule of thumb) | §10 |
 | Hiking time (Naismith) | **1 h per 3 mi + 1 h per 2,000 ft** up | §20 |
 | Beginner hiking time | **2 mph + 1 h per 1,000 ft** up, plus breaks | §20 |
+| Bear-country triangle (tent, kitchen, food) | **200 ft** (BearWise/LNT) to **100 yd / 300 ft** (NPS/IGBC grizzly country) | §16 |
 | Bear spray | EPA-registered, **7.9 oz** or more, holstered | §16 |
 | Hammock straps | **1 in** wide or more | §2 |
 | Emergency | **911** (112 EU, 999 UK) | §4 |
