@@ -78,7 +78,7 @@ def fig_layers():
     layers = [
         ("Shell", "Blocks wind and rain. Rain jacket and rain pants.", GREEN, GREEN_SOFT),
         ("Insulating layer", "Traps warm air. Fleece, puffy (down or synthetic).", AMBER, AMBER_SOFT),
-        ("Base layer", "Moves sweat off skin. Synthetic or wool, never cotton.", BLUE, BLUE_SOFT),
+        ("Base layer", "Wicks sweat. Synthetic or wool, never cotton.", BLUE, BLUE_SOFT),
     ]
     x0, y0, w, h = 40, 30, 640, 300
     for i, (name, desc, c, soft) in enumerate(layers):
@@ -86,7 +86,7 @@ def fig_layers():
         b.append(f'<rect x="{x0+inset}" y="{y0+inset}" width="{w-2*inset}" height="{h-2*inset}" rx="18" '
                  f'fill="{soft}" stroke="{c}" stroke-width="3"/>')
         b.append(t(x0 + inset + 18, y0 + inset + 28, name, 16, c, weight="bold"))
-        b.append(t(x0 + inset + 18 + len(name) * 9 + 14, y0 + inset + 28, desc, 14, INK))
+        b.append(t(x0 + inset + 18 + len(name) * 9 + 14, y0 + inset + 28, desc, 13, INK))
     b.append(f'<rect x="{x0+135}" y="{y0+135}" width="{w-270}" height="{h-270}" rx="12" fill="white" stroke="{MUTED}" stroke-dasharray="5 4"/>')
     b.append(t(360, y0 + 155, "Skin: aim for warm and dry, not hot and sweaty", 14, MUTED, "middle", italic=True))
     b.append(t(360, 360, "Add layers when you stop; shed them before you sweat when you start moving.", 14, INK, "middle"))
@@ -189,7 +189,7 @@ def fig_cathole():
     b.append(f'<rect x="470" y="60" width="230" height="270" rx="12" fill="{SURFACE}" stroke="{BORDER}"/>')
     b.append(lines(485, 90, ["At least 200 ft", "(about 70 big steps)", "from:"], 15, INK, gap=20, weight="bold"))
     b.append(lines(495, 160, ["- water", "- camp", "- trails"], 15, INK, gap=22))
-    b.append(lines(485, 250, ["Pack out toilet paper", "where rules say so;", "use a WAG bag where", "catholes aren't allowed."], 13, MUTED, gap=17))
+    b.append(lines(485, 250, ["Pack out toilet paper", "(animals dig it up);", "use a WAG bag where", "catholes aren't allowed."], 13, MUTED, gap=17))
     save("fig06_cathole.svg", wrap(720, 350, "".join(b)))
 
 
@@ -204,7 +204,9 @@ def fig_tarp():
     b.append(f'<line x1="360" y1="140" x2="360" y2="300" stroke="{GREEN}" stroke-width="1.5" stroke-dasharray="5 4"/>')
     for (x, y), (sx, sy) in (((160, 300), (110, 350)), ((560, 300), (610, 350))):
         b.append(f'<line x1="{x}" y1="{y}" x2="{sx}" y2="{sy}" stroke="{INK}" stroke-width="2"/>')
-        b.append(f'<line x1="{sx}" y1="{sy}" x2="{sx-6}" y2="{sy+14}" stroke="{INK}" stroke-width="4"/>')
+        # stake top leans away from the tarp, about 45 degrees
+        lean = 12 if sx < 360 else -12
+        b.append(f'<line x1="{sx}" y1="{sy}" x2="{sx+lean}" y2="{sy+12}" stroke="{INK}" stroke-width="4"/>')
     b.append(lines(70, 110, ["Bowline (fixed loop)", "around the first tree"], 14, BLUE, gap=17, weight="bold"))
     b.append(lines(650, 110, ["Trucker's hitch to", "tension the ridgeline"], 14, RED, "end", 17, "bold"))
     b.append(t(360, 385, "Taut-line hitch on each guyline (adjustable)", 14, AMBER, "middle", "bold"))
