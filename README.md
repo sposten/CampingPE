@@ -32,6 +32,10 @@ Regenerate the figures with `python3 figures/make_figures.py` (no dependencies).
 
 The latest edition of every guide in the series is at **[proenough.com/guides](https://proenough.com/guides/)**.
 
+## Suggest a Change
+
+Corrections and improvements are welcome. [Open an issue](../../issues/new/choose) to flag a mistake, or send a pull request that edits `pro-enough-camping-backpacking-guide.md` (the HTML and PDF are rebuilt after merging). See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the details.
+
 ## License
 
 © 2026 Sam Posten, ProEnough LLC. Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (see [`LICENSE`](LICENSE)). You're free to read, print, share, and adapt it, including for classes and workshops, as long as you credit "Sam Posten, ProEnough LLC (proenough.com)" and share adapted versions under the same license.
