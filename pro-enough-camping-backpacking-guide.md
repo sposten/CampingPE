@@ -261,7 +261,7 @@ Most backpacking and car-camping tents are **double-wall**: an inner tent of bre
 Words you'll see:
 
 - **Footprint:** a ground sheet under the tent floor that protects it from abrasion. A cut-to-size piece of thin plastic sheeting or house-wrap material works about as well as the branded one.
-- **Vestibule:** the covered space between the inner tent door and the fly. It's where boots and the pack go, and (with the door open and great care, see §12) occasionally the place you boil water in a storm.
+- **Vestibule:** the covered space between the inner tent door and the fly. It's where wet boots and packs go—not a kitchen (see §12 on carbon monoxide and fire hazards).
 - **Freestanding / semi-freestanding / non-freestanding:** whether the tent stands up on its poles alone or needs stakes and guylines to hold its shape. Non-freestanding (including trekking-pole tents) is lighter but needs good staking.
 - **Capacity:** a "2-person" tent fits two people who like each other a lot. Many people buy one size up for comfort.
 - **Season rating:** "3-season" tents are for spring, summer and fall; "4-season" tents handle snow load and strong wind and are heavier and warmer. Almost everyone starting out wants a 3-season tent.
@@ -572,7 +572,7 @@ For most beginners, a **canister stove** for backpacking and a **two-burner prop
 - **Handle boiling water slowly.** Scald burns from tipped pots are one of the most common camp injuries. Use a pot gripper and pour while seated.
 
 > [!WARNING]
-> **Never run a stove, heater, lantern or grill inside a tent.** Fuel-burning appliances make carbon monoxide (CO), an odorless gas that can kill sleeping people in an enclosed space. The US Consumer Product Safety Commission specifically warns against using fuel-burning heaters and lanterns while sleeping in tents and campers, and notes the risk is higher at altitude. A tent also burns. If a storm forces you to boil water in the vestibule, keep the outer door wide open, keep the stove well away from the fabric, watch it every second, and never fall asleep with it burning. Early CO poisoning feels like flu: headache, dizziness, nausea, sleepiness, confusion. If anyone has those symptoms near a running stove, turn it off, get everyone into fresh air, and get medical help.
+> **Never run a stove, heater, lantern or grill inside a tent or a tent vestibule.** Fuel-burning appliances make carbon monoxide (CO), an odorless gas that can kill people in an enclosed space. The US Consumer Product Safety Commission specifically warns against using fuel-burning stoves, heaters, lanterns and charcoal grills inside tents and campers, and notes the risk is higher at altitude. Tent fabric also melts and burns fast. In a storm, eat no-cook food or cook outdoors under a separate open tarp (§28) instead. Early CO poisoning feels like flu: headache, dizziness, nausea, sleepiness, confusion. If anyone has those symptoms near a running stove, turn it off, get everyone into fresh air, and get medical help.
 
 #### Food: How Much and What Kind
 
@@ -1377,7 +1377,7 @@ Ending a trip early is not a failure. Walking out because of a bad forecast, a b
 | Do | Don't |
 | :--- | :--- |
 | Pitch on durable, flat, slightly raised ground | Pitch in hollows or under dead branches |
-| Cook downwind, away from the tent | Run a stove, heater or lantern inside the tent |
+| Cook downwind, away from the tent | Run a stove, heater, lantern or grill inside a tent or vestibule |
 | Store every scented item before dark | Keep snacks, toothpaste or trash in the tent |
 | Strain and scatter dishwater 200 ft from water | Wash in the lake or stream |
 | Fire only if allowed, small, in an existing ring | Leave a fire unattended or warm |
