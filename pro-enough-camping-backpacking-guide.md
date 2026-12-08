@@ -559,7 +559,7 @@ Hot food at the end of a long day is one of the great pleasures of camping. It's
 
 For most beginners, a **canister stove** for backpacking and a **two-burner propane stove** for car camping are the easy choices.
 
-**Cold weather and canisters.** Canister fuel has to turn from liquid to gas, and that gets harder as it gets colder. Performance drops off noticeably below freezing, and standard canisters work poorly or not at all in deep cold (the isobutane component stops vaporizing well somewhere around the low teens °F; brands quote slightly different numbers). Keep the canister warm: in your jacket before cooking, in your sleeping bag overnight (in its own bag), or in a shallow pan of cool water while cooking. For real winter camping, people use liquid-fuel stoves or special inverted-canister setups.
+**Cold weather and canisters.** Canister fuel has to turn from liquid to gas, and that gets harder as it gets colder. Performance drops off noticeably below freezing, and standard canisters work poorly or not at all in deep cold (the isobutane component stops vaporizing well somewhere around the low teens °F; brands quote slightly different numbers). Keep the canister warm: in your jacket before cooking, in your sleeping bag overnight (in its own bag), or in a shallow pan of cool (never hot) liquid water while cooking. Never heat a fuel canister over a flame, use hot water, or wrap a tight windscreen around an upright canister stove—trapped heat can overpressurize and rupture the canister. For real winter camping, people use liquid-fuel stoves or special inverted-canister setups.
 
 **Fire restrictions affect stoves too.** During high fire danger, many land managers allow only stoves with an on/off valve, which rules out alcohol and wood-burning stoves. Check before you go (§15).
 
@@ -568,6 +568,7 @@ For most beginners, a **canister stove** for backpacking and a **two-burner prop
 - **Cook on stable, bare ground**, away from the tent, dry grass and overhanging branches. Clear a space and set the pot on the stove, not the stove on a pot.
 - **Never leave a lit stove unattended**, and keep kids and dogs out of the "kitchen zone."
 - **Check connections** for leaks before lighting (you'll smell gas or hear hissing). Light it with your face and hands out of the way.
+- **Never refuel a lit or hot stove.** Let liquid-fuel and alcohol stoves go out and cool completely before adding fuel, and refuel away from open flames. Alcohol flames are nearly invisible in daylight; hold your hand well above the burner to check for heat before touching or refilling it. Never try to refill disposable fuel canisters.
 - **Let canisters and stoves cool** before packing.
 - **Handle boiling water slowly.** Scald burns from tipped pots are one of the most common camp injuries. Use a pot gripper and pour while seated.
 
