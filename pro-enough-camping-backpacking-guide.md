@@ -1407,6 +1407,7 @@ Plan Ahead and Prepare · Travel and Camp on Durable Surfaces · Dispose of Wast
 
 
 ### B
+- **Backflush:** Pushing clean water backward through a hollow-fiber water filter to clear trapped silt and restore flow.
 - **Backpacking:** Camping with everything carried on your back to a site away from roads.
 - **Bailout:** A planned early exit from a route.
 - **B.A.R.K. Ranger:** NPS program for pet owners: Bag waste, Always leash, Respect wildlife, Know where you can go.
@@ -1427,6 +1428,7 @@ Plan Ahead and Prepare · Travel and Camp on Durable Surfaces · Dispose of Wast
 - **Car camping:** Camping at a site you drive to.
 - **Cathole:** A small hole for human waste, 6 to 8 inches deep, 200 feet from water, camp and trails.
 - **CDC (Centers for Disease Control and Prevention):** US public health agency; source for water treatment and tick guidance.
+- **Chlorine dioxide:** Chemical water disinfectant (drops or tablets) effective against bacteria, viruses and *Giardia*, and—with longer label contact times—*Cryptosporidium*.
 - **Clove hitch:** A quick, adjustable knot for attaching a line to a pole or tree.
 - **CO (carbon monoxide):** Odorless, poisonous gas from burning fuel; why stoves stay out of tents.
 - **Comfort rating:** ISO sleeping-bag temperature at which a typical cold sleeper is comfortable.
@@ -1444,6 +1446,7 @@ Plan Ahead and Prepare · Travel and Camp on Durable Surfaces · Dispose of Wast
 - **Dispersed camping:** Camping on public land outside developed campgrounds.
 - **Double-wall tent:** Inner tent plus separate rainfly, which reduces condensation.
 - **Down:** Lightweight bird-plumage insulation; very warm per ounce, weak when soaked.
+- **Duff:** The layer of decomposing leaves, pine needles and organic debris on the forest floor.
 - **Durable surface:** Ground that resists damage: rock, gravel, sand, dry grass, established sites.
 
 
